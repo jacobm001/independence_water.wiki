@@ -1,5 +1,12 @@
 # Operating System
 
-Description: Ubuntu 14.04 LTS
+Ubuntu 14.04 (Trusty) LTS
 
-Codename:    Trusty
+# Web Stack
+
+- Webserver: Apache2
+- Backend: php5
+  - phpCAS
+- Frontend: HTML5/CSS/Javascript
+  - jQuery
+  - D3
