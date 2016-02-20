@@ -10,3 +10,4 @@ Ubuntu 14.04 (Trusty) LTS
 - Frontend: HTML5/CSS/Javascript
   - jQuery
   - D3
+- Database: PostgreSQL
