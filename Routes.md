@@ -1,0 +1,3 @@
+- Meter Information
+  - `api/{meter_id}/{data increments}`
+  - `api/upload`
