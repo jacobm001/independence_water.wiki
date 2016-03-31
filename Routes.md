@@ -1,3 +1,7 @@
 - Meter Information
   - `api/{meter_id}/{data increments}`
   - `api/upload`
+  - `api/read/day`
+  - `api/read/week`
+  - `api/read/month`
+  - `api/read/year`
